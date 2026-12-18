@@ -18,14 +18,54 @@ This project combines epidemiological, survival, and economic data to examine:
 - **World Health Organization (WHO):** Five-year net survival estimates for women diagnosed during 2017–2021.
 - **World Bank:** GDP per capita (PPP, constant 2021 international dollars) and income classifications.
 
-## Methodology
+## Data Preparation & Methodology
 
-1. Cleaned and validated the source datasets.
+The project includes the source datasets, cleaned datasets, integrated analytical files, and Jupyter notebooks documenting the preparation workflow.
+
+1. Inspected, cleaned, and validated the source datasets.
 2. Integrated country-level data using ISO3 country codes.
 3. Used age-standardized rates for epidemiological comparisons across countries.
 4. Calculated percentage changes in incidence, mortality, and DALYs, and survival gaps relative to income-group medians.
 5. Examined the relationship between GDP per capita and survival using Spearman rank correlation.
 6. Developed an interactive Power BI dashboard with filters, country-level drill-through, and custom tooltips.
+
+## Repository Structure
+
+```text
+Breast-Cancer-Global-Analysis/
+├── Data/
+│   ├── Raw/                 # Original source datasets
+│   └── Processed/           # Cleaned, mapped, integrated and analysis datasets
+├── Notebooks/               # Jupyter notebooks for data inspection and preparation
+├── Dashboard_Screenshots/   # Dashboard images
+├── README.md
+└── Visualization Report Breast Cancer.pbix
+```
+
+### Raw Data
+
+- [GBD_Breast_Cancer_Raw.csv](Data/Raw/GBD_Breast_Cancer_Raw.csv) — IHME source data.
+- [WHO_Breast_Cancer_Survival_Raw.csv](Data/Raw/WHO_Breast_Cancer_Survival_Raw.csv) — WHO survival source data.
+- [WorldBank_Economic_Context_Raw.csv](Data/Raw/WorldBank_Economic_Context_Raw.csv) — World Bank economic context.
+
+### Processed Data
+
+- [GBD_Breast_Cancer_Clean.csv](Data/Processed/GBD_Breast_Cancer_Clean.csv)
+- [WHO_Breast_Cancer_Survival_Clean.csv](Data/Processed/WHO_Breast_Cancer_Survival_Clean.csv)
+- [WorldBank_Economic_Context_Clean.csv](Data/Processed/WorldBank_Economic_Context_Clean.csv)
+- [GBD_ISO3_Country_Mapping.csv](Data/Processed/GBD_ISO3_Country_Mapping.csv) — country-name to ISO3 mapping.
+- [Breast_Cancer_Integrated_Dataset.csv](Data/Processed/Breast_Cancer_Integrated_Dataset.csv) — integrated source data.
+- [Breast_Cancer_Country_Year_Analysis.csv](Data/Processed/Breast_Cancer_Country_Year_Analysis.csv) — country-year analytical dataset.
+- [Breast_Cancer_Country_Summary.csv](Data/Processed/Breast_Cancer_Country_Summary.csv) — country-level summary.
+
+### Jupyter Notebooks
+
+The notebooks are organized in the order of the data preparation workflow:
+
+1. [01 – GBD Data Cleaning](Notebooks/01_GBD_Data_Cleaning.ipynb)
+2. [02 – WHO Data Inspection](Notebooks/02_WHO_Data_Inspection.ipynb)
+3. [03 – World Bank Data Inspection](Notebooks/03_WorldBank_Data_Inspection.ipynb)
+4. [04 – Data Integration](Notebooks/04_Data_Integration.ipynb)
 
 ## Key Findings
 
@@ -65,9 +105,8 @@ This was a collaborative academic project.
 
 ## Tools & Skills
 
-- Microsoft Power BI
-- Power Query
-- DAX
+- Python, Pandas, Jupyter Notebook
+- Microsoft Power BI, Power Query, DAX
 - Data Cleaning & Transformation
 - Data Integration (ISO3 country mapping)
 - Exploratory Data Analysis
