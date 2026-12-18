@@ -1,0 +1,205 @@
+gbd_country,who_country,iso3,mapping_status
+Afghanistan,Afghanistan,AFG,Exact/Normalized
+Albania,Albania,ALB,Exact/Normalized
+Algeria,Algeria,DZA,Exact/Normalized
+American Samoa,,,Unmatched
+Andorra,Andorra,AND,Exact/Normalized
+Angola,Angola,AGO,Exact/Normalized
+Antigua and Barbuda,Antigua and Barbuda,ATG,Exact/Normalized
+Argentina,Argentina,ARG,Exact/Normalized
+Armenia,Armenia,ARM,Exact/Normalized
+Australia,Australia,AUS,Exact/Normalized
+Austria,Austria,AUT,Exact/Normalized
+Azerbaijan,Azerbaijan,AZE,Exact/Normalized
+Bahamas,Bahamas,BHS,Exact/Normalized
+Bahrain,Bahrain,BHR,Exact/Normalized
+Bangladesh,Bangladesh,BGD,Exact/Normalized
+Barbados,Barbados,BRB,Exact/Normalized
+Belarus,Belarus,BLR,Exact/Normalized
+Belgium,Belgium,BEL,Exact/Normalized
+Belize,Belize,BLZ,Exact/Normalized
+Benin,Benin,BEN,Exact/Normalized
+Bermuda,,,Unmatched
+Bhutan,Bhutan,BTN,Exact/Normalized
+Bolivia (Plurinational State of),Bolivia (Plurinational State of),BOL,Exact/Normalized
+Bosnia and Herzegovina,Bosnia and Herzegovina,BIH,Exact/Normalized
+Botswana,Botswana,BWA,Exact/Normalized
+Brazil,Brazil,BRA,Exact/Normalized
+Brunei Darussalam,Brunei Darussalam,BRN,Exact/Normalized
+Bulgaria,Bulgaria,BGR,Exact/Normalized
+Burkina Faso,Burkina Faso,BFA,Exact/Normalized
+Burundi,Burundi,BDI,Exact/Normalized
+Cabo Verde,Cabo Verde,CPV,Exact/Normalized
+Cambodia,Cambodia,KHM,Exact/Normalized
+Cameroon,Cameroon,CMR,Exact/Normalized
+Canada,Canada,CAN,Exact/Normalized
+Central African Republic,Central African Republic,CAF,Exact/Normalized
+Chad,Chad,TCD,Exact/Normalized
+Chile,Chile,CHL,Exact/Normalized
+China,China,CHN,Exact/Normalized
+Colombia,Colombia,COL,Exact/Normalized
+Comoros,Comoros,COM,Exact/Normalized
+Congo,Congo,COG,Exact/Normalized
+Cook Islands,Cook Islands,COK,Exact/Normalized
+Costa Rica,Costa Rica,CRI,Exact/Normalized
+Croatia,Croatia,HRV,Exact/Normalized
+Cuba,Cuba,CUB,Exact/Normalized
+Cyprus,Cyprus,CYP,Exact/Normalized
+Czechia,Czechia,CZE,Exact/Normalized
+Côte d'Ivoire,Cote d'Ivoire,CIV,Exact/Normalized
+Democratic People's Republic of Korea,Democratic People's Republic of Korea,PRK,Exact/Normalized
+Democratic Republic of the Congo,Democratic Republic of the Congo,COD,Exact/Normalized
+Denmark,Denmark,DNK,Exact/Normalized
+Djibouti,Djibouti,DJI,Exact/Normalized
+Dominica,Dominica,DMA,Exact/Normalized
+Dominican Republic,Dominican Republic,DOM,Exact/Normalized
+Ecuador,Ecuador,ECU,Exact/Normalized
+Egypt,Egypt,EGY,Exact/Normalized
+El Salvador,El Salvador,SLV,Exact/Normalized
+Equatorial Guinea,Equatorial Guinea,GNQ,Exact/Normalized
+Eritrea,Eritrea,ERI,Exact/Normalized
+Estonia,Estonia,EST,Exact/Normalized
+Eswatini,Eswatini,SWZ,Exact/Normalized
+Ethiopia,Ethiopia,ETH,Exact/Normalized
+Fiji,Fiji,FJI,Exact/Normalized
+Finland,Finland,FIN,Exact/Normalized
+France,France,FRA,Exact/Normalized
+Gabon,Gabon,GAB,Exact/Normalized
+Gambia,Gambia,GMB,Exact/Normalized
+Georgia,Georgia,GEO,Exact/Normalized
+Germany,Germany,DEU,Exact/Normalized
+Ghana,Ghana,GHA,Exact/Normalized
+Greece,Greece,GRC,Exact/Normalized
+Greenland,,,Unmatched
+Grenada,Grenada,GRD,Exact/Normalized
+Guam,,,Unmatched
+Guatemala,Guatemala,GTM,Exact/Normalized
+Guinea,Guinea,GIN,Exact/Normalized
+Guinea-Bissau,Guinea-Bissau,GNB,Exact/Normalized
+Guyana,Guyana,GUY,Exact/Normalized
+Haiti,Haiti,HTI,Exact/Normalized
+Honduras,Honduras,HND,Exact/Normalized
+Hungary,Hungary,HUN,Exact/Normalized
+Iceland,Iceland,ISL,Exact/Normalized
+India,India,IND,Exact/Normalized
+Indonesia,Indonesia,IDN,Exact/Normalized
+Iran (Islamic Republic of),Iran (Islamic Republic of),IRN,Exact/Normalized
+Iraq,Iraq,IRQ,Exact/Normalized
+Ireland,Ireland,IRL,Exact/Normalized
+Israel,Israel,ISR,Exact/Normalized
+Italy,Italy,ITA,Exact/Normalized
+Jamaica,Jamaica,JAM,Exact/Normalized
+Japan,Japan,JPN,Exact/Normalized
+Jordan,Jordan,JOR,Exact/Normalized
+Kazakhstan,Kazakhstan,KAZ,Exact/Normalized
+Kenya,Kenya,KEN,Exact/Normalized
+Kiribati,Kiribati,KIR,Exact/Normalized
+Kuwait,Kuwait,KWT,Exact/Normalized
+Kyrgyzstan,Kyrgyzstan,KGZ,Exact/Normalized
+Lao People's Democratic Republic,Lao People's Democratic Republic,LAO,Exact/Normalized
+Latvia,Latvia,LVA,Exact/Normalized
+Lebanon,Lebanon,LBN,Exact/Normalized
+Lesotho,Lesotho,LSO,Exact/Normalized
+Liberia,Liberia,LBR,Exact/Normalized
+Libya,Libya,LBY,Exact/Normalized
+Lithuania,Lithuania,LTU,Exact/Normalized
+Luxembourg,Luxembourg,LUX,Exact/Normalized
+Madagascar,Madagascar,MDG,Exact/Normalized
+Malawi,Malawi,MWI,Exact/Normalized
+Malaysia,Malaysia,MYS,Exact/Normalized
+Maldives,Maldives,MDV,Exact/Normalized
+Mali,Mali,MLI,Exact/Normalized
+Malta,Malta,MLT,Exact/Normalized
+Marshall Islands,Marshall Islands,MHL,Exact/Normalized
+Mauritania,Mauritania,MRT,Exact/Normalized
+Mauritius,Mauritius,MUS,Exact/Normalized
+Mexico,Mexico,MEX,Exact/Normalized
+Micronesia (Federated States of),Micronesia (Federated States of),FSM,Exact/Normalized
+Monaco,Monaco,MCO,Exact/Normalized
+Mongolia,Mongolia,MNG,Exact/Normalized
+Montenegro,Montenegro,MNE,Exact/Normalized
+Morocco,Morocco,MAR,Exact/Normalized
+Mozambique,Mozambique,MOZ,Exact/Normalized
+Myanmar,Myanmar,MMR,Exact/Normalized
+Namibia,Namibia,NAM,Exact/Normalized
+Nauru,,,Unmatched
+Nepal,Nepal,NPL,Exact/Normalized
+Netherlands,Netherlands (Kingdom of),NLD,Verified alias
+New Zealand,New Zealand,NZL,Exact/Normalized
+Nicaragua,Nicaragua,NIC,Exact/Normalized
+Niger,Niger,NER,Exact/Normalized
+Nigeria,Nigeria,NGA,Exact/Normalized
+Niue,Niue,NIU,Exact/Normalized
+North Macedonia,North Macedonia,MKD,Exact/Normalized
+Northern Mariana Islands,,,Unmatched
+Norway,Norway,NOR,Exact/Normalized
+Oman,Oman,OMN,Exact/Normalized
+Pakistan,Pakistan,PAK,Exact/Normalized
+Palau,Palau,PLW,Exact/Normalized
+Palestine,,,Unmatched
+Panama,Panama,PAN,Exact/Normalized
+Papua New Guinea,Papua New Guinea,PNG,Exact/Normalized
+Paraguay,Paraguay,PRY,Exact/Normalized
+Peru,Peru,PER,Exact/Normalized
+Philippines,Philippines,PHL,Exact/Normalized
+Poland,Poland,POL,Exact/Normalized
+Portugal,Portugal,PRT,Exact/Normalized
+Puerto Rico,,,Unmatched
+Qatar,Qatar,QAT,Exact/Normalized
+Republic of Korea,Republic of Korea,KOR,Exact/Normalized
+Republic of Moldova,Republic of Moldova,MDA,Exact/Normalized
+Romania,Romania,ROU,Exact/Normalized
+Russian Federation,Russian Federation,RUS,Exact/Normalized
+Rwanda,Rwanda,RWA,Exact/Normalized
+Saint Kitts and Nevis,Saint Kitts and Nevis,KNA,Exact/Normalized
+Saint Lucia,Saint Lucia,LCA,Exact/Normalized
+Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,VCT,Exact/Normalized
+Samoa,Samoa,WSM,Exact/Normalized
+San Marino,San Marino,SMR,Exact/Normalized
+Sao Tome and Principe,Sao Tome and Principe,STP,Exact/Normalized
+Saudi Arabia,Saudi Arabia,SAU,Exact/Normalized
+Senegal,Senegal,SEN,Exact/Normalized
+Serbia,Serbia,SRB,Exact/Normalized
+Seychelles,Seychelles,SYC,Exact/Normalized
+Sierra Leone,Sierra Leone,SLE,Exact/Normalized
+Singapore,Singapore,SGP,Exact/Normalized
+Slovakia,Slovakia,SVK,Exact/Normalized
+Slovenia,Slovenia,SVN,Exact/Normalized
+Solomon Islands,Solomon Islands,SLB,Exact/Normalized
+Somalia,Somalia,SOM,Exact/Normalized
+South Africa,South Africa,ZAF,Exact/Normalized
+South Sudan,South Sudan,SSD,Exact/Normalized
+Spain,Spain,ESP,Exact/Normalized
+Sri Lanka,Sri Lanka,LKA,Exact/Normalized
+Sudan,Sudan,SDN,Exact/Normalized
+Suriname,Suriname,SUR,Exact/Normalized
+Sweden,Sweden,SWE,Exact/Normalized
+Switzerland,Switzerland,CHE,Exact/Normalized
+Syrian Arab Republic,Syrian Arab Republic,SYR,Exact/Normalized
+Taiwan,,,Unmatched
+Tajikistan,Tajikistan,TJK,Exact/Normalized
+Thailand,Thailand,THA,Exact/Normalized
+Timor-Leste,Timor-Leste,TLS,Exact/Normalized
+Togo,Togo,TGO,Exact/Normalized
+Tokelau,,,Unmatched
+Tonga,Tonga,TON,Exact/Normalized
+Trinidad and Tobago,Trinidad and Tobago,TTO,Exact/Normalized
+Tunisia,Tunisia,TUN,Exact/Normalized
+Turkmenistan,Turkmenistan,TKM,Exact/Normalized
+Tuvalu,Tuvalu,TUV,Exact/Normalized
+Türkiye,Türkiye,TUR,Exact/Normalized
+Uganda,Uganda,UGA,Exact/Normalized
+Ukraine,Ukraine,UKR,Exact/Normalized
+United Arab Emirates,United Arab Emirates,ARE,Exact/Normalized
+United Kingdom,United Kingdom of Great Britain and Northern Ireland,GBR,Alias
+United Republic of Tanzania,United Republic of Tanzania,TZA,Exact/Normalized
+United States Virgin Islands,,,Unmatched
+United States of America,United States of America,USA,Exact/Normalized
+Uruguay,Uruguay,URY,Exact/Normalized
+Uzbekistan,Uzbekistan,UZB,Exact/Normalized
+Vanuatu,Vanuatu,VUT,Exact/Normalized
+Venezuela (Bolivarian Republic of),Venezuela (Bolivarian Republic of),VEN,Exact/Normalized
+Viet Nam,Viet Nam,VNM,Exact/Normalized
+Yemen,Yemen,YEM,Exact/Normalized
+Zambia,Zambia,ZMB,Exact/Normalized
+Zimbabwe,Zimbabwe,ZWE,Exact/Normalized
