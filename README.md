@@ -1,145 +1,203 @@
 # Global Breast Cancer Analysis
 
-An interactive Power BI project exploring global breast cancer trends, five-year survival outcomes, and socioeconomic differences across countries.
+An end-to-end data analysis and visualization project combining global breast cancer epidemiology, five-year survival estimates, and socioeconomic context across countries. The project uses Python and Jupyter for data preparation and statistical analysis, and Power BI for interactive exploration.
 
 ![Power BI dashboard preview](Dashboard_Screenshots/Visualization%20Dashboard.png)
 
-## Project Overview
+## At a glance
 
-This project combines epidemiological, survival, and economic data to examine:
-- Breast cancer incidence, mortality, and disability-adjusted life years (DALYs) from 1990 to 2023.
-- Differences in five-year net survival across World Bank income groups.
-- The association between GDP per capita and five-year survival.
-- Countries whose survival outcomes are above or below their income-group median.
+| | |
+|---|---|
+| **Geographic coverage** | 184 countries and territories represented in all three sources |
+| **Epidemiological period** | 1990–2023 |
+| **Survival period** | 2017–2021 |
+| **Economic context** | GDP per capita PPP, average for 2017–2021 |
+| **Analysis-ready dataset** | 6,256 country-year records |
+| **Tools** | Python, Pandas, Jupyter Notebook, World Bank API, Power BI |
 
-## Data Sources
+## Research questions
 
-- **IHME – Global Burden of Disease 2023:** Incidence, mortality, and DALYs data for 1990–2023.
-- **World Health Organization (WHO):** Five-year net survival estimates for women diagnosed during 2017–2021.
-- **World Bank:** GDP per capita (PPP, constant 2021 international dollars) and income classifications.
+1. How did breast cancer incidence, mortality, and disability-adjusted life years (DALYs) change from 1990 to 2023?
+2. How does five-year net survival differ across World Bank income groups?
+3. How strongly is GDP per capita associated with five-year survival across countries?
+4. Which countries have survival estimates notably above or below the median of their income group?
 
-## Data Preparation & Methodology
+## Key findings
 
-The project includes the source datasets, cleaned datasets, integrated analytical files, and Jupyter notebooks documenting the preparation workflow.
+- **Strong positive association:** GDP per capita and five-year survival had a Spearman rank correlation of **0.855** across 184 countries.
+- **Survival gap by income group:** mean five-year survival was **83.28%** in high-income countries and **38.51%** in low-income countries — a difference of **44.77 percentage points**.
+- **Different country-level trajectories:** the unweighted mean of country age-standardized incidence rates increased by approximately **45.2%** between 1990 and 2023; mortality rates increased by approximately **17.8%**, and DALYs rates by approximately **19.0%**. These figures compare the average rate across the included countries in the first and last years; they are not population-weighted global changes.
+- **Variation within income groups:** Nicaragua's survival estimate was **79.20%**, or **29.79 percentage points** above the median for its income group. Micronesia's estimate was **43.36%**, or **33.76 percentage points** below its income-group median.
 
-1. Inspected, cleaned, and validated the source datasets.
-2. Integrated country-level data using ISO3 country codes.
-3. Used age-standardized rates for epidemiological comparisons across countries.
-4. Calculated percentage changes in incidence, mortality, and DALYs, and survival gaps relative to income-group medians.
-5. Examined the relationship between GDP per capita and survival using Spearman rank correlation.
-6. Developed an interactive Power BI dashboard with filters, country-level drill-through, and custom tooltips.
+These are descriptive findings. Correlation does not establish causation, and country-level averages should not be interpreted as population-weighted global estimates.
 
-## Repository Structure
+## Data sources
 
-```text
+| Source | Data used | Period / role |
+|---|---|---|
+| [IHME – Global Burden of Disease Results](https://ghdx.healthdata.org/gbd-results-tool) | Breast cancer incidence, deaths, and DALYs | Annual estimates, 1990–2023 |
+| [World Health Organization](https://www.who.int/data) | Five-year net survival estimates for women diagnosed with breast cancer, including uncertainty bounds | 2017–2021 |
+| [World Bank – GDP per capita, PPP](https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.PP.KD) | GDP per capita in constant 2021 international dollars | Average of available annual values for 2017–2021 |
+| [World Bank – Country metadata](https://api.worldbank.org/v2/country?format=json&per_page=300) | Country names, regions, and income classifications | Metadata returned by the API at collection time |
+
+**Important time-period distinction:** the GBD data is an annual time series. WHO survival and World Bank GDP are fixed-period country-level indicators for 2017–2021; they are not annual observations for every year from 1990 to 2023.
+
+## Methodology
+
+### 1. Source inspection and preparation
+
+- Inspected the GBD source data, including dimensions, missing values, duplicate records, epidemiological measures, age groups, metrics, uncertainty bounds, and geographic/time coverage.
+- Validated WHO survival estimates against the 0–100% range and checked that lower and upper uncertainty bounds contain the point estimate.
+- Retrieved GDP per capita data from the World Bank API, averaged available values over 2017–2021 by ISO3 country code, and joined the result to country metadata.
+- Preserved the GBD source records in the prepared working file. The GBD notebook performs data profiling, validation, and sorting; it does not remove observations. The “Clean” filename is retained for consistency with the project workflow.
+
+### 2. Country mapping and integration
+
+- Standardized geographic identifiers using ISO3 country codes.
+- Mapped 193 GBD locations to ISO3 codes.
+- Identified **184 countries and territories** represented across all three datasets.
+- Used an inner join to create a consistent shared-country analytical scope.
+- Produced an integrated dataset of **56,304 rows × 28 columns**.
+- Filtered to age-standardized rates and pivoted deaths, incidence, and DALYs into separate measures.
+- Produced an analysis-ready dataset of **6,256 rows × 19 columns**: 184 countries × 34 years, with complete 1990–2023 coverage.
+
+### 3. Derived measures and statistical analysis
+
+- **Percentage change by country:** calculated for each epidemiological measure as (value in 2023 / value in 1990 - 1) × 100.
+- **Survival gap:** country five-year survival estimate minus the median survival estimate of its World Bank income group, expressed in percentage points.
+- **Income-group comparisons:** calculated country-level mean and median survival estimates.
+- **Association analysis:** calculated Pearson and Spearman correlations between GDP per capita and five-year survival. Spearman is used to describe the monotonic rank association.
+
+## Repository structure
+
+~~~text
 Breast-Cancer-Global-Analysis/
 ├── Data/
-│   ├── Raw/                 # Original source datasets
-│   └── Processed/           # Cleaned, mapped, integrated and analysis datasets
-├── Notebooks/               # Jupyter notebooks for data inspection and preparation
-├── Dashboard_Screenshots/   # Dashboard images
+│   ├── Raw/                 # Original source extracts
+│   └── Processed/           # Prepared, mapped, integrated, and analysis files
+├── Notebooks/               # Four notebooks, in workflow order
+├── Dashboard_Screenshots/   # Power BI dashboard screenshots
 ├── README.md
 ├── requirements.txt
 └── Visualization Report Breast Cancer.pbix
-```
+~~~
 
-### Raw Data
+### Data files
 
-- [GBD_Breast_Cancer_Raw.csv](Data/Raw/GBD_Breast_Cancer_Raw.csv) — IHME source data.
-- [WHO_Breast_Cancer_Survival_Raw.csv](Data/Raw/WHO_Breast_Cancer_Survival_Raw.csv) — WHO survival source data.
-- [WorldBank_Economic_Context_Raw.csv](Data/Raw/WorldBank_Economic_Context_Raw.csv) — World Bank economic context.
+**Raw data**
+- [GBD_Breast_Cancer_Raw.csv](Data/Raw/GBD_Breast_Cancer_Raw.csv)
+- [WHO_Breast_Cancer_Survival_Raw.csv](Data/Raw/WHO_Breast_Cancer_Survival_Raw.csv)
+- [WorldBank_Economic_Context_Raw.csv](Data/Raw/WorldBank_Economic_Context_Raw.csv)
 
-### Processed Data
-
-- [GBD_Breast_Cancer_Clean.csv](Data/Processed/GBD_Breast_Cancer_Clean.csv)
-- [WHO_Breast_Cancer_Survival_Clean.csv](Data/Processed/WHO_Breast_Cancer_Survival_Clean.csv)
-- [WorldBank_Economic_Context_Clean.csv](Data/Processed/WorldBank_Economic_Context_Clean.csv)
-- [GBD_ISO3_Country_Mapping.csv](Data/Processed/GBD_ISO3_Country_Mapping.csv) — country-name to ISO3 mapping.
-- [Breast_Cancer_Integrated_Dataset.csv](Data/Processed/Breast_Cancer_Integrated_Dataset.csv) — integrated source data.
-- [Breast_Cancer_Country_Year_Analysis.csv](Data/Processed/Breast_Cancer_Country_Year_Analysis.csv) — country-year analytical dataset.
+**Processed data**
+- [GBD_Breast_Cancer_Clean.csv](Data/Processed/GBD_Breast_Cancer_Clean.csv) — validated and sorted GBD working copy; source records are retained.
+- [WHO_Breast_Cancer_Survival_Clean.csv](Data/Processed/WHO_Breast_Cancer_Survival_Clean.csv) — standardized country-level survival estimates and uncertainty bounds.
+- [WorldBank_Economic_Context_Clean.csv](Data/Processed/WorldBank_Economic_Context_Clean.csv) — GDP averages and country metadata.
+- [GBD_ISO3_Country_Mapping.csv](Data/Processed/GBD_ISO3_Country_Mapping.csv) — GBD location-to-ISO3 mapping.
+- [Breast_Cancer_Integrated_Dataset.csv](Data/Processed/Breast_Cancer_Integrated_Dataset.csv) — integrated source-level records.
+- [Breast_Cancer_Country_Year_Analysis.csv](Data/Processed/Breast_Cancer_Country_Year_Analysis.csv) — primary country-year analytical dataset.
 - [Breast_Cancer_Country_Summary.csv](Data/Processed/Breast_Cancer_Country_Summary.csv) — country-level summary.
 
-### Jupyter Notebooks
+## Notebooks
 
-The notebooks are organized in the order of the data preparation workflow:
+Run the notebooks in this order:
 
-1. [01 – GBD Data Cleaning](Notebooks/01_GBD_Data_Cleaning.ipynb)
-2. [02 – WHO Data Inspection](Notebooks/02_WHO_Data_Inspection.ipynb)
-3. [03 – World Bank Data Inspection](Notebooks/03_WorldBank_Data_Inspection.ipynb)
-4. [04 – Data Integration](Notebooks/04_Data_Integration.ipynb)
+1. [01 – GBD Data Cleaning & Quality Checks](Notebooks/01_GBD_Data_Cleaning.ipynb)
+2. [02 – WHO Survival Data Inspection](Notebooks/02_WHO_Data_Inspection.ipynb)
+3. [03 – World Bank Economic Data Collection](Notebooks/03_WorldBank_Data_Inspection.ipynb)
+4. [04 – Country Mapping, Data Integration & Analysis](Notebooks/04_Data_Integration.ipynb)
 
-## Running the Notebooks
+The notebooks document the data sources, processing decisions, validation checks, outputs, and analytical limitations.
 
-The notebooks are designed to be run in the following order:
+## Run locally
 
-1. GBD data cleaning and quality checks.
-2. WHO survival data inspection and preparation.
-3. World Bank economic data collection and preparation.
-4. Country mapping, data integration, and analytical dataset creation.
+### Requirements
 
-Install the required Python packages:
+- Python 3.10 or later recommended
+- Internet connection for the World Bank API request in notebook 03
+- Power BI Desktop to open and interact with the PBIX report (Windows)
 
-```bash
+### Setup
+
+Clone the repository and open a terminal in the project folder:
+
+~~~bash
+git clone https://github.com/ShirTroyna8/Breast-Cancer-Global-Analysis.git
+cd Breast-Cancer-Global-Analysis
+~~~
+
+Create and activate a virtual environment (recommended):
+
+~~~bash
+python -m venv .venv
+~~~
+
+Windows PowerShell:
+
+~~~powershell
+.venv\Scripts\Activate.ps1
+~~~
+
+macOS / Linux:
+
+~~~bash
+source .venv/bin/activate
+~~~
+
+Install dependencies and launch JupyterLab:
+
+~~~bash
 pip install -r requirements.txt
-```
+jupyter lab
+~~~
 
-Run Jupyter from the repository root (or open the notebooks from the `Notebooks` folder). The notebooks use project-relative paths to read source files from `Data/Raw` and write prepared datasets to `Data/Processed`. The World Bank notebook accesses the public World Bank API and therefore requires an internet connection.
+Open the notebooks from the Notebooks folder and run them in the numbered order above. The notebooks resolve the project root and use relative paths to read from Data/Raw and write to Data/Processed. Notebook 03 calls the public World Bank API and requires internet access. The Power BI report can be opened separately in Power BI Desktop.
 
-## Key Findings
+## Dashboard
 
-- The analysis includes **184 countries and territories**.
-- The Spearman correlation between GDP per capita and five-year survival was **0.855**, indicating a strong positive association.
-- Mean five-year survival was **83.28%** in high-income countries and **38.51%** in low-income countries — a difference of **44.77 percentage points**.
-- Country-level results varied substantially within the same income group.
-
-*The reported averages are unweighted country-level averages, not population-weighted global estimates. Correlation does not establish causation.*
-
-## Dashboard Features
-
-- Global trends in incidence, mortality, and DALYs (1990–2023).
+The Power BI report includes:
+- Annual trend analysis for incidence, mortality, and DALYs.
 - Geographic comparison of five-year survival.
-- GDP per capita vs. survival scatter plot.
-- Income-group comparisons and country-level outliers.
-- Country Details drill-through and custom tooltips.
+- GDP per capita versus five-year survival scatter plot.
+- Survival comparisons by World Bank income group.
+- Country-level comparison against the income-group survival median.
+- Income-group filtering, country drill-through, and custom tooltips.
 
-### Dashboard Screenshots
+The year-range filter applies to the GBD annual trend analysis. It does not turn the fixed-period WHO survival and World Bank GDP measures into annual time series.
 
-| Main dashboard | Country-level analysis |
+### Screenshots
+
+| Main dashboard | Additional view |
 |---|---|
-| ![Main dashboard](Dashboard_Screenshots/Visualization%20Dashboard.png) | ![Country analysis](Dashboard_Screenshots/Vis%202.png) |
+| ![Main Power BI dashboard](Dashboard_Screenshots/Visualization%20Dashboard.png) | ![Dashboard view](Dashboard_Screenshots/Vis%202.png) |
 
-[View all dashboard screenshots](Dashboard_Screenshots/)
+[Browse all dashboard screenshots](Dashboard_Screenshots/)
 
-## My Contribution
+[Open the Power BI report](Visualization%20Report%20Breast%20Cancer.pbix)
 
-I contributed to the end-to-end analytical workflow, including:
-- Data cleaning, validation, and preparation.
-- Integration of epidemiological, survival, and economic datasets using country codes.
-- Exploratory and statistical analysis, including KPI and correlation calculations.
-- Development of the interactive Power BI dashboard, including visualizations, filters, drill-through, and tooltips.
-- Documentation of the methodology, findings, and limitations.
+## Tools and skills demonstrated
 
-This was a collaborative academic project.
+- **Python:** Pandas, NumPy, requests, pathlib, data processing.
+- **Data acquisition:** World Bank REST API.
+- **Data quality:** profiling, missing-value and duplicate checks, range and uncertainty validation.
+- **Data integration:** ISO3 mapping, joins, reshaping, country-level aggregation.
+- **Analytics:** percentage-change calculations, descriptive statistics, Pearson and Spearman correlation.
+- **Business intelligence:** Power BI, data modeling, KPIs, interactive filters, drill-through, and tooltips.
+- **Documentation:** reproducible notebooks and project-level documentation.
 
-## Tools & Skills
+## Limitations and interpretation
 
-- Python, Pandas, Jupyter Notebook
-- Microsoft Power BI, Power Query, DAX
-- Data Cleaning & Transformation
-- Data Integration (ISO3 country mapping)
-- Exploratory Data Analysis
-- Statistical Analysis (Spearman correlation)
-- Data Visualization & Dashboard Design
+- **Modeled survival estimates:** some WHO country estimates are modeled rather than based directly on observed population-based cancer registry data. Uncertainty bounds should be considered when interpreting country differences.
+- **Different reporting periods:** GBD trends cover 1990–2023, while survival and GDP refer to 2017–2021. Their relationship is cross-sectional, not a year-by-year causal analysis.
+- **Shared-country coverage:** the inner join limits the integrated analysis to 184 countries and territories represented in all three sources.
+- **Unweighted averages:** country-level means give each included country equal weight. They are not population-weighted global estimates.
+- **Income classifications:** the World Bank income group is taken from the country metadata available at collection time and is not a historical classification for every year in the GBD series.
+- **No causal inference:** GDP and survival may be associated, but the analysis does not isolate the effects of screening, stage at diagnosis, treatment access, healthcare capacity, or other factors.
 
-## Limitations
+## Project contribution
 
-Some WHO survival values are modeled estimates rather than direct cancer-registry observations. The source datasets cover different time periods, and the analysis does not establish causal relationships. The analysis is limited to the 184 countries and territories included after data integration.
-
-## Project Files
-
-- [Power BI dashboard (.pbix)](Visualization%20Report%20Breast%20Cancer.pbix)
-- [Dashboard screenshots](Dashboard_Screenshots/)
+This was a collaborative academic project. My contribution covered the analytical workflow, including source-data inspection and preparation, country-code mapping and integration, exploratory and statistical analysis, and development of the interactive Power BI dashboard and its supporting documentation.
 
 ---
 
-*Academic data visualization project.*
+*Academic data analysis and visualization project.*
