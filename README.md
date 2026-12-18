@@ -39,6 +39,7 @@ Breast-Cancer-Global-Analysis/
 ├── Notebooks/               # Jupyter notebooks for data inspection and preparation
 ├── Dashboard_Screenshots/   # Dashboard images
 ├── README.md
+├── requirements.txt
 └── Visualization Report Breast Cancer.pbix
 ```
 
@@ -66,6 +67,23 @@ The notebooks are organized in the order of the data preparation workflow:
 2. [02 – WHO Data Inspection](Notebooks/02_WHO_Data_Inspection.ipynb)
 3. [03 – World Bank Data Inspection](Notebooks/03_WorldBank_Data_Inspection.ipynb)
 4. [04 – Data Integration](Notebooks/04_Data_Integration.ipynb)
+
+## Running the Notebooks
+
+The notebooks are designed to be run in the following order:
+
+1. GBD data cleaning and quality checks.
+2. WHO survival data inspection and preparation.
+3. World Bank economic data collection and preparation.
+4. Country mapping, data integration, and analytical dataset creation.
+
+Install the required Python packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run Jupyter from the repository root (or open the notebooks from the `Notebooks` folder). The notebooks use project-relative paths to read source files from `Data/Raw` and write prepared datasets to `Data/Processed`. The World Bank notebook accesses the public World Bank API and therefore requires an internet connection.
 
 ## Key Findings
 
