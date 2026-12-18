@@ -153,6 +153,38 @@ jupyter lab
 
 Open the notebooks from the Notebooks folder and run them in the numbered order above. The notebooks resolve the project root and use relative paths to read from Data/Raw and write to Data/Processed. Notebook 03 calls the public World Bank API and requires internet access. The Power BI report can be opened separately in Power BI Desktop.
 
+
+## Data documentation
+
+- [Data sources & provenance](Data/DATA_SOURCES.md) — source systems, indicators, periods, transformations, and interpretation boundaries.
+- [Data dictionary](Data/DATA_DICTIONARY.md) — file-level descriptions, analytical grain, and key field definitions.
+
+## Automated data-quality checks
+
+The repository includes a small regression test suite for the committed analysis outputs. It checks:
+
+- Expected country and year coverage (184 countries × 34 years).
+- One record per ISO3-country/year pair and complete annual coverage.
+- Non-negative, finite epidemiological rates.
+- Survival values within 0–100% and consistent uncertainty bounds.
+- One-row-per-country summary output and presence of derived metrics.
+
+Run from the repository root after installing the requirements:
+
+```bash
+pytest -q
+```
+
+These tests validate the committed processed snapshot. They do not replace re-running notebooks 01–04, inspecting source-data changes, or reviewing the assumptions behind the analysis.
+
+## Reproducibility notes
+
+- Use Python 3.10+ and run notebooks in numerical order.
+- Notebook 03 uses the live World Bank API. Its output can change when the API's underlying data or classifications are revised.
+- The committed processed CSVs represent the snapshot used for the published dashboard and reported findings.
+- If you refresh source data, rerun notebook 04 and the automated tests, then review any changed country coverage or headline statistics before updating the dashboard and README findings.
+- The Power BI file is a separate deliverable; the Python test suite does not validate visuals, DAX measures, relationships, or slicer behavior.
+
 ## Dashboard
 
 The Power BI report includes:
