@@ -1,0 +1,195 @@
+iso3,country,who_region_code,who_region,period,indicator,survival_5y_pct,survival_lower_pct,survival_upper_pct,date_modified
+AFG,Afghanistan,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",42.31,23.59,63.93,2026-06-24T21:00:00.000Z
+ALB,Albania,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",79.06,63.48,89.22,2026-06-24T21:00:00.000Z
+DZA,Algeria,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",45.83,33.14,57.56,2026-06-24T21:00:00.000Z
+AND,Andorra,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",90.66,81.43,95.28,2026-06-24T21:00:00.000Z
+AGO,Angola,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",44.89,26.51,64.18,2026-06-24T21:00:00.000Z
+ATG,Antigua and Barbuda,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",88.16,76.32,94.48,2026-06-24T21:00:00.000Z
+ARG,Argentina,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",84.9,80.7,88.34,2026-06-24T21:00:00.000Z
+ARM,Armenia,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",77.12,60.4,88.26,2026-06-24T21:00:00.000Z
+AUS,Australia,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",90.83,88.55,92.69,2026-06-24T21:00:00.000Z
+AUT,Austria,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",86.87,83.93,89.38,2026-06-24T21:00:00.000Z
+AZE,Azerbaijan,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",74.27,57.86,86.06,2026-06-24T21:00:00.000Z
+BHS,Bahamas,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",84.05,69.49,92.05,2026-06-24T21:00:00.000Z
+BHR,Bahrain,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",73.71,61.43,83.05,2026-06-24T21:00:00.000Z
+BGD,Bangladesh,SEAR,South-East Asia,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",60.34,36.78,77.12,2026-06-24T21:00:00.000Z
+BRB,Barbados,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",86.95,73.41,93.4,2026-06-24T21:00:00.000Z
+BLR,Belarus,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",79.66,63.83,88.78,2026-06-24T21:00:00.000Z
+BEL,Belgium,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",91.5,91.0,92.0,2026-06-24T21:00:00.000Z
+BLZ,Belize,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",62.22,39.96,79.62,2026-06-24T21:00:00.000Z
+BEN,Benin,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",33.27,17.79,53.31,2026-06-24T21:00:00.000Z
+BTN,Bhutan,SEAR,South-East Asia,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",45.35,24.46,67.63,2026-06-24T21:00:00.000Z
+BOL,Bolivia (Plurinational State of),AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",75.83,58.72,87.07,2026-06-24T21:00:00.000Z
+BIH,Bosnia and Herzegovina,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",82.41,68.45,90.49,2026-06-24T21:00:00.000Z
+BWA,Botswana,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",60.04,40.26,76.92,2026-06-24T21:00:00.000Z
+BRA,Brazil,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",90.34,85.58,93.97,2026-06-24T21:00:00.000Z
+BRN,Brunei Darussalam,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",80.43,64.75,89.97,2026-06-24T21:00:00.000Z
+BGR,Bulgaria,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",80.13,75.61,83.88,2026-06-24T21:00:00.000Z
+BFA,Burkina Faso,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",36.25,19.47,55.68,2026-06-24T21:00:00.000Z
+BDI,Burundi,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",31.49,17.0,51.43,2026-06-24T21:00:00.000Z
+CPV,Cabo Verde,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",50.47,28.89,72.4,2026-06-24T21:00:00.000Z
+KHM,Cambodia,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",64.5,43.82,79.15,2026-06-24T21:00:00.000Z
+CMR,Cameroon,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",44.46,26.81,64.34,2026-06-24T21:00:00.000Z
+CAN,Canada,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",89.28,86.77,91.32,2026-06-24T21:00:00.000Z
+CAF,Central African Republic,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",24.64,12.17,44.49,2026-06-24T21:00:00.000Z
+TCD,Chad,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",32.06,17.52,52.56,2026-06-24T21:00:00.000Z
+CHL,Chile,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",80.66,75.49,84.72,2026-06-24T21:00:00.000Z
+CHN,China,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",80.46,77.23,83.1,2026-06-24T21:00:00.000Z
+COL,Colombia,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",83.28,76.21,88.63,2026-06-24T21:00:00.000Z
+COM,Comoros,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",37.62,20.26,59.36,2026-06-24T21:00:00.000Z
+COG,Congo,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",38.41,21.49,59.18,2026-06-24T21:00:00.000Z
+COK,Cook Islands,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",59.63,37.44,79.3,2026-06-24T21:00:00.000Z
+CRI,Costa Rica,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",86.84,82.65,90.1,2026-06-24T21:00:00.000Z
+CIV,Cote d'Ivoire,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",36.76,20.25,55.64,2026-06-24T21:00:00.000Z
+HRV,Croatia,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",79.31,74.76,83.34,2026-06-24T21:00:00.000Z
+CUB,Cuba,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",78.21,73.53,82.22,2026-06-24T21:00:00.000Z
+CYP,Cyprus,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",91.83,86.64,95.45,2026-06-24T21:00:00.000Z
+CZE,Czechia,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",83.44,79.91,86.36,2026-06-24T21:00:00.000Z
+PRK,Democratic People's Republic of Korea,SEAR,South-East Asia,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",66.94,46.9,81.26,2026-06-24T21:00:00.000Z
+COD,Democratic Republic of the Congo,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",32.31,17.16,52.19,2026-06-24T21:00:00.000Z
+DNK,Denmark,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",91.03,89.75,92.17,2026-06-24T21:00:00.000Z
+DJI,Djibouti,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",35.96,19.69,57.46,2026-06-24T21:00:00.000Z
+DMA,Dominica,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",63.36,41.66,81.5,2026-06-24T21:00:00.000Z
+DOM,Dominican Republic,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",82.7,68.0,90.97,2026-06-24T21:00:00.000Z
+ECU,Ecuador,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",80.55,75.24,84.94,2026-06-24T21:00:00.000Z
+EGY,Egypt,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",65.12,45.94,80.48,2026-06-24T21:00:00.000Z
+SLV,El Salvador,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",81.27,65.67,90.16,2026-06-24T21:00:00.000Z
+GNQ,Equatorial Guinea,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",51.15,32.53,70.35,2026-06-24T21:00:00.000Z
+ERI,Eritrea,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",37.14,19.42,57.92,2026-06-24T21:00:00.000Z
+EST,Estonia,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",82.07,77.46,85.81,2026-06-24T21:00:00.000Z
+SWZ,Eswatini,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",30.58,15.55,52.55,2026-06-24T21:00:00.000Z
+ETH,Ethiopia,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",43.33,24.74,62.72,2026-06-24T21:00:00.000Z
+FJI,Fiji,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",48.4,29.13,68.49,2026-06-24T21:00:00.000Z
+FIN,Finland,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",91.42,90.23,92.53,2026-06-24T21:00:00.000Z
+FRA,France,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",88.41,85.47,90.78,2026-06-24T21:00:00.000Z
+GAB,Gabon,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",62.61,41.8,78.36,2026-06-24T21:00:00.000Z
+GMB,Gambia,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",35.41,18.84,56.32,2026-06-24T21:00:00.000Z
+GEO,Georgia,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",78.43,61.38,88.77,2026-06-24T21:00:00.000Z
+DEU,Germany,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",87.62,84.98,89.92,2026-06-24T21:00:00.000Z
+GHA,Ghana,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",48.98,29.57,68.25,2026-06-24T21:00:00.000Z
+GRC,Greece,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",88.05,77.75,93.69,2026-06-24T21:00:00.000Z
+GRD,Grenada,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",62.98,40.92,80.39,2026-06-24T21:00:00.000Z
+GTM,Guatemala,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",77.29,60.96,88.03,2026-06-24T21:00:00.000Z
+GIN,Guinea,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",30.7,16.4,49.69,2026-06-24T21:00:00.000Z
+GNB,Guinea-Bissau,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",31.0,15.97,51.07,2026-06-24T21:00:00.000Z
+GUY,Guyana,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",64.55,57.48,71.17,2026-06-24T21:00:00.000Z
+HTI,Haiti,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",52.81,33.01,72.77,2026-06-24T21:00:00.000Z
+HND,Honduras,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",78.49,62.62,88.72,2026-06-24T21:00:00.000Z
+HUN,Hungary,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",82.5,81.3,83.7,2026-06-24T21:00:00.000Z
+ISL,Iceland,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",89.24,86.87,91.05,2026-06-24T21:00:00.000Z
+IND,India,SEAR,South-East Asia,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",65.74,53.9,75.46,2026-06-24T21:00:00.000Z
+IDN,Indonesia,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",73.6,60.03,84.84,2026-06-24T21:00:00.000Z
+IRN,Iran (Islamic Republic of),EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",54.17,38.74,68.72,2026-06-24T21:00:00.000Z
+IRQ,Iraq,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",61.47,41.1,78.05,2026-06-24T21:00:00.000Z
+IRL,Ireland,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",87.3,85.4,89.0,2026-06-24T21:00:00.000Z
+ISR,Israel,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",90.43,87.78,92.44,2026-06-24T21:00:00.000Z
+ITA,Italy,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",86.8,83.74,89.37,2026-06-24T21:00:00.000Z
+JAM,Jamaica,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",81.45,66.18,90.8,2026-06-24T21:00:00.000Z
+JPN,Japan,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",91.65,89.52,93.38,2026-06-24T21:00:00.000Z
+JOR,Jordan,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",72.69,54.18,85.36,2026-06-24T21:00:00.000Z
+KAZ,Kazakhstan,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",82.9,80.1,86.0,2026-06-24T21:00:00.000Z
+KEN,Kenya,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",43.43,24.67,63.44,2026-06-24T21:00:00.000Z
+KIR,Kiribati,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",43.66,24.89,64.28,2026-06-24T21:00:00.000Z
+KWT,Kuwait,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",77.3,68.97,83.97,2026-06-24T21:00:00.000Z
+KGZ,Kyrgyzstan,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",66.46,48.2,80.6,2026-06-24T21:00:00.000Z
+LAO,Lao People's Democratic Republic,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",59.65,39.28,76.18,2026-06-24T21:00:00.000Z
+LVA,Latvia,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",86.65,83.1,89.53,2026-06-24T21:00:00.000Z
+LBN,Lebanon,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",77.56,61.7,87.99,2026-06-24T21:00:00.000Z
+LSO,Lesotho,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",26.6,13.19,48.23,2026-06-24T21:00:00.000Z
+LBR,Liberia,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",35.14,18.78,57.13,2026-06-24T21:00:00.000Z
+LBY,Libya,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",69.52,52.12,82.81,2026-06-24T21:00:00.000Z
+LTU,Lithuania,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",77.66,72.5,81.94,2026-06-24T21:00:00.000Z
+LUX,Luxembourg,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",87.67,76.34,93.89,2026-06-24T21:00:00.000Z
+MDG,Madagascar,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",43.5,25.41,63.26,2026-06-24T21:00:00.000Z
+MWI,Malawi,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",41.58,21.69,62.44,2026-06-24T21:00:00.000Z
+MYS,Malaysia,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",71.71,60.35,80.24,2026-06-24T21:00:00.000Z
+MDV,Maldives,SEAR,South-East Asia,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",77.52,60.52,88.56,2026-06-24T21:00:00.000Z
+MLI,Mali,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",41.16,23.95,60.0,2026-06-24T21:00:00.000Z
+MLT,Malta,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",89.27,85.22,92.5,2026-06-24T21:00:00.000Z
+MHL,Marshall Islands,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",48.68,27.67,70.99,2026-06-24T21:00:00.000Z
+MRT,Mauritania,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",59.52,40.02,76.67,2026-06-24T21:00:00.000Z
+MUS,Mauritius,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",84.49,75.21,90.96,2026-06-24T21:00:00.000Z
+MEX,Mexico,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",81.24,66.27,90.43,2026-06-24T21:00:00.000Z
+FSM,Micronesia (Federated States of),WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",43.36,24.66,64.12,2026-06-24T21:00:00.000Z
+MCO,Monaco,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",94.0,86.86,97.05,2026-06-24T21:00:00.000Z
+MNG,Mongolia,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",78.6,68.42,86.37,2026-06-24T21:00:00.000Z
+MNE,Montenegro,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",82.68,68.65,90.65,2026-06-24T21:00:00.000Z
+MAR,Morocco,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",66.45,46.5,81.48,2026-06-24T21:00:00.000Z
+MOZ,Mozambique,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",38.16,21.13,57.71,2026-06-24T21:00:00.000Z
+MMR,Myanmar,SEAR,South-East Asia,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",62.84,40.78,78.76,2026-06-24T21:00:00.000Z
+NAM,Namibia,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",53.54,45.33,61.05,2026-06-24T21:00:00.000Z
+NRU,Naoero,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",42.21,23.34,63.59,2026-06-24T21:00:00.000Z
+NPL,Nepal,SEAR,South-East Asia,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",61.6,41.1,78.95,2026-06-24T21:00:00.000Z
+NLD,Netherlands (Kingdom of the),EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",88.78,86.18,90.9,2026-06-24T21:00:00.000Z
+NZL,New Zealand,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",89.11,86.27,91.36,2026-06-24T21:00:00.000Z
+NIC,Nicaragua,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",79.2,64.38,89.73,2026-06-24T21:00:00.000Z
+NER,Niger,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",39.59,22.35,59.57,2026-06-24T21:00:00.000Z
+NGA,Nigeria,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",27.7,22.09,34.12,2026-06-24T21:00:00.000Z
+NIU,Niue,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",54.7,31.92,77.16,2026-06-24T21:00:00.000Z
+MKD,North Macedonia,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",78.81,63.26,88.25,2026-06-24T21:00:00.000Z
+NOR,Norway,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",91.02,89.8,92.18,2026-06-24T21:00:00.000Z
+OMN,Oman,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",73.59,56.92,85.32,2026-06-24T21:00:00.000Z
+PAK,Pakistan,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",59.02,37.89,77.04,2026-06-24T21:00:00.000Z
+PLW,Palau,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",53.07,31.15,73.95,2026-06-24T21:00:00.000Z
+PAN,Panama,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",86.39,73.57,93.37,2026-06-24T21:00:00.000Z
+PNG,Papua New Guinea,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",63.02,43.8,79.07,2026-06-24T21:00:00.000Z
+PRY,Paraguay,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",79.43,64.45,89.59,2026-06-24T21:00:00.000Z
+PER,Peru,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",85.8,81.24,89.73,2026-06-24T21:00:00.000Z
+PHL,Philippines,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",69.49,50.39,83.4,2026-06-24T21:00:00.000Z
+POL,Poland,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",79.31,75.25,83.02,2026-06-24T21:00:00.000Z
+PRT,Portugal,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",90.06,87.4,92.35,2026-06-24T21:00:00.000Z
+QAT,Qatar,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",82.69,68.3,91.21,2026-06-24T21:00:00.000Z
+KOR,Republic of Korea,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",88.63,85.86,90.88,2026-06-24T21:00:00.000Z
+MDA,Republic of Moldova,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",70.23,52.13,83.58,2026-06-24T21:00:00.000Z
+ROU,Romania,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",79.7,72.52,85.5,2026-06-24T21:00:00.000Z
+RUS,Russian Federation,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",71.78,65.47,77.21,2026-06-24T21:00:00.000Z
+RWA,Rwanda,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",48.4,30.68,67.19,2026-06-24T21:00:00.000Z
+KNA,Saint Kitts and Nevis,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",62.95,40.89,80.54,2026-06-24T21:00:00.000Z
+LCA,Saint Lucia,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",63.68,42.05,81.35,2026-06-24T21:00:00.000Z
+VCT,Saint Vincent and the Grenadines,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",60.84,38.74,80.33,2026-06-24T21:00:00.000Z
+WSM,Samoa,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",52.13,32.02,73.22,2026-06-24T21:00:00.000Z
+SMR,San Marino,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",67.1,42.82,84.19,2026-06-24T21:00:00.000Z
+STP,Sao Tome and Principe,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",39.61,21.77,63.35,2026-06-24T21:00:00.000Z
+SAU,Saudi Arabia,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",69.96,50.71,83.19,2026-06-24T21:00:00.000Z
+SEN,Senegal,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",52.63,33.08,70.51,2026-06-24T21:00:00.000Z
+SRB,Serbia,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",79.78,64.8,88.95,2026-06-24T21:00:00.000Z
+SYC,Seychelles,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",56.93,34.37,76.17,2026-06-24T21:00:00.000Z
+SLE,Sierra Leone,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",33.75,17.38,53.53,2026-06-24T21:00:00.000Z
+SGP,Singapore,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",83.5,81.2,85.6,2026-06-24T21:00:00.000Z
+SVK,Slovakia,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",77.04,70.84,81.84,2026-06-24T21:00:00.000Z
+SVN,Slovenia,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",86.3,84.9,87.7,2026-06-24T21:00:00.000Z
+SLB,Solomon Islands,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",49.41,29.29,69.12,2026-06-24T21:00:00.000Z
+SOM,Somalia,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",29.89,15.39,48.86,2026-06-24T21:00:00.000Z
+ZAF,South Africa,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",54.36,47.03,61.26,2026-06-24T21:00:00.000Z
+SSD,South Sudan,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",38.56,20.81,58.28,2026-06-24T21:00:00.000Z
+ESP,Spain,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",87.61,84.73,90.09,2026-06-24T21:00:00.000Z
+LKA,Sri Lanka,SEAR,South-East Asia,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",77.15,59.93,88.14,2026-06-24T21:00:00.000Z
+SDN,Sudan,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",49.72,30.84,68.82,2026-06-24T21:00:00.000Z
+SUR,Suriname,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",84.01,69.75,91.93,2026-06-24T21:00:00.000Z
+SWE,Sweden,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",92.52,91.46,93.46,2026-06-24T21:00:00.000Z
+CHE,Switzerland,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",88.92,87.28,90.26,2026-06-24T21:00:00.000Z
+SYR,Syrian Arab Republic,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",61.36,40.31,77.01,2026-06-24T21:00:00.000Z
+TJK,Tajikistan,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",63.29,43.5,78.51,2026-06-24T21:00:00.000Z
+THA,Thailand,SEAR,South-East Asia,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",77.55,67.76,84.69,2026-06-24T21:00:00.000Z
+TLS,Timor-Leste,SEAR,South-East Asia,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",48.41,28.83,68.47,2026-06-24T21:00:00.000Z
+TGO,Togo,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",42.29,25.2,63.06,2026-06-24T21:00:00.000Z
+TON,Tonga,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",49.23,28.53,69.8,2026-06-24T21:00:00.000Z
+TTO,Trinidad and Tobago,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",85.3,72.33,92.76,2026-06-24T21:00:00.000Z
+TUN,Tunisia,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",73.49,55.19,85.62,2026-06-24T21:00:00.000Z
+TKM,Turkmenistan,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",73.4,54.74,85.95,2026-06-24T21:00:00.000Z
+TUV,Tuvalu,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",49.03,28.87,70.18,2026-06-24T21:00:00.000Z
+TUR,Türkiye,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",84.45,80.63,87.64,2026-06-24T21:00:00.000Z
+UGA,Uganda,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",37.58,30.45,45.05,2026-06-24T21:00:00.000Z
+UKR,Ukraine,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",77.19,60.6,87.94,2026-06-24T21:00:00.000Z
+ARE,United Arab Emirates,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",80.71,62.98,90.09,2026-06-24T21:00:00.000Z
+GBR,United Kingdom of Great Britain and Northern Ireland,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",87.84,84.95,90.07,2026-06-24T21:00:00.000Z
+TZA,United Republic of Tanzania,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",46.55,27.88,66.15,2026-06-24T21:00:00.000Z
+USA,United States of America,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",90.94,88.64,92.74,2026-06-24T21:00:00.000Z
+URY,Uruguay,AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",83.85,70.22,91.72,2026-06-24T21:00:00.000Z
+UZB,Uzbekistan,EUR,Europe,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",67.6,48.86,81.22,2026-06-24T21:00:00.000Z
+VUT,Vanuatu,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",45.98,25.56,66.57,2026-06-24T21:00:00.000Z
+VEN,Venezuela (Bolivarian Republic of),AMR,Americas,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",82.91,68.27,91.21,2026-06-24T21:00:00.000Z
+VNM,Viet Nam,WPR,Western Pacific,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",76.63,58.04,87.52,2026-06-24T21:00:00.000Z
+YEM,Yemen,EMR,Eastern Mediterranean,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",45.19,26.85,64.26,2026-06-24T21:00:00.000Z
+ZMB,Zambia,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",44.75,36.0,53.65,2026-06-24T21:00:00.000Z
+ZWE,Zimbabwe,AFR,Africa,2017-2021,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",47.18,28.38,66.44,2026-06-24T21:00:00.000Z
