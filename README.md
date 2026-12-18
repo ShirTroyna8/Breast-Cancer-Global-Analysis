@@ -2,6 +2,8 @@
 
 An end-to-end data analysis and visualization project combining global breast cancer epidemiology, five-year survival estimates, and socioeconomic context across countries. The project uses Python and Jupyter for data preparation and statistical analysis, and Power BI for interactive exploration.
 
+[![Data quality checks](https://github.com/ShirTroyna8/Breast-Cancer-Global-Analysis/actions/workflows/data-quality.yml/badge.svg)](https://github.com/ShirTroyna8/Breast-Cancer-Global-Analysis/actions/workflows/data-quality.yml)
+
 ![Power BI dashboard preview](Dashboard_Screenshots/Visualization%20Dashboard.png)
 
 ## At a glance
@@ -161,7 +163,7 @@ Open the notebooks from the Notebooks folder and run them in the numbered order 
 
 ## Automated data-quality checks
 
-The repository includes a small regression test suite for the committed analysis outputs. It checks:
+The repository includes six regression tests for the committed analysis outputs. They check:
 
 - Expected country and year coverage (184 countries × 34 years).
 - One record per ISO3-country/year pair and complete annual coverage.
