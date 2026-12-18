@@ -83,3 +83,39 @@ def test_country_summary_is_one_row_per_country():
         values = pd.to_numeric(df[column], errors="coerce")
         assert values.notna().all()
         assert np.isfinite(values).all()
+
+
+def test_integrated_dataset_has_expected_scope():
+    df = load_processed("Breast_Cancer_Integrated_Dataset.csv")
+
+    assert len(df) == 56_304
+    assert df["iso3"].nunique() == 184
+    assert df["iso3"].notna().all()
+
+    expected = {
+        "measure_name",
+        "age_name",
+        "metric_name",
+        "year",
+        "val",
+        "survival_5y_pct",
+        "gdp_per_capita_ppp",
+        "income_group",
+    }
+    assert expected.issubset(df.columns)
+
+
+def test_country_mapping_is_auditable_and_one_to_one():
+    df = load_processed("GBD_ISO3_Country_Mapping.csv")
+
+    assert len(df) == 204
+    assert df["gbd_country"].notna().all()
+    assert df["gbd_country"].is_unique
+
+    mapped = df[df["iso3"].notna()]
+    assert len(mapped) == 193
+    assert mapped["iso3"].is_unique
+    assert set(mapped["mapping_status"].dropna()).issubset(
+        {"Exact/Normalized", "Alias", "Verified alias"}
+    )
+    assert (df["mapping_status"] == "Unmatched").sum() == 11
